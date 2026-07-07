@@ -12,7 +12,7 @@
       filename="gz-sim-physics-system"
       name="gz::sim::systems::Physics">
       <engine>
-        <filename>gz-physics6-dartnn-plugin</filename>
+        <filename>gz-physics7-dartnn-plugin</filename>
       </engine>
     </plugin>
 
